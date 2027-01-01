@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#252625" />
+    <meta name="description" content="Savings Town — Swiss Minimal 3D daily savings app in Indian rupees (₹)." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>SAVINGS TOWN</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css?v=12" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <div class="loading-screen">
+        <div class="spinner" aria-hidden="true"></div>
+        <p class="muted">Loading Savings Town…</p>
+      </div>
+    </div>
+
+    <!-- Fixed Dark Charcoal Bottom Navigation Pill -->
+    <nav id="bottom-nav" class="bottom-nav hidden" aria-label="Main navigation">
+      <button type="button" class="nav-item active" data-tab="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 10.5L12 3l9 7.5" />
+          <path d="M5.5 9.5V19a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V9.5" />
+          <path d="M9.5 20v-5.5h5V20" />
+        </svg>
+        <span>Home</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="history">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="8.5" />
+          <path d="M12 7.5V12l3 2" />
+        </svg>
+        <span>History</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="groups">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20" />
+          <circle cx="10" cy="7.5" r="3.5" />
+          <path d="M20 20v-1.5a3.5 3.5 0 0 0-2.5-3.35" />
+          <path d="M15.5 4.2a3.5 3.5 0 0 1 0 6.6" />
+        </svg>
+        <span>Groups</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="profile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8.2" r="3.7" />
+          <path d="M5 20a7 7 0 0 1 14 0" />
+        </svg>
+        <span>Profile</span>
+      </button>
+    </nav>
+
+    <!-- Modal Root -->
+    <div id="modal-root" class="hidden"></div>
+
+    <!-- Toast Root (for undo & feedback) -->
+    <div id="toast-root" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Public Firebase Configuration (no secret keys) -->
+    <script src="./firebase-config.js?v=5"></script>
+    <script type="module" src="./js/app.js?v=12"></script>
+  </body>
+</html>

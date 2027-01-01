@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#292B2D"/>
+  <!-- Floating concrete diamond island -->
+  <polygon points="256,286 382,344 256,404 130,344" fill="#D5D7D3"/>
+  <polygon points="130,344 256,404 256,432 130,372" fill="#9FA2A0"/>
+  <polygon points="256,404 382,344 382,372 256,432" fill="#777B7D"/>
+  <!-- Matte concrete brutalist hero tower -->
+  <polygon points="256,112 326,144 256,176 186,144" fill="#E6E7E4"/>
+  <polygon points="186,144 256,176 256,342 186,310" fill="#BFC2BE"/>
+  <polygon points="256,176 326,144 326,310 256,342" fill="#8C908E"/>
+  <!-- Electric lime crown trim -->
+  <polygon points="256,102 308,126 256,150 204,126" fill="#B8F500"/>
+  <!-- Recessed minimal windows -->
+  <polygon points="204,200 238,216 238,236 204,220" fill="#292B2D"/>
+  <polygon points="204,244 238,260 238,280 204,264" fill="#292B2D"/>
+  <polygon points="274,216 308,200 308,220 274,236" fill="#B8F500" opacity="0.85"/>
+  <polygon points="274,260 308,244 308,264 274,280" fill="#292B2D"/>
+  <!-- Electric lime geometric tree -->
+  <rect x="336" y="314" width="10" height="24" rx="4" fill="#292B2D"/>
+  <polygon points="341,246 368,288 341,302 314,288" fill="#B8F500"/>
+  <polygon points="314,288 341,302 341,322 314,308" fill="#9BD100"/>
+  <polygon points="341,302 368,288 368,308 341,322" fill="#7CA800"/>
+</svg>

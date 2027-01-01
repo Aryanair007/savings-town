@@ -1,0 +1,13 @@
+tests/
+.git/
+.gitignore
+.firebaserc
+.firebaserc.example
+firebase.json
+firestore.rules
+firestore.rules.example
+firestore.indexes.json
+firebase-config.example.js
+README.md
+*.py
+*.mjs
